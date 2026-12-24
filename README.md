@@ -42,4 +42,4 @@ Este é um estudo acadêmico e não substitui avaliação médica.
 
 ## Autoria
 
-Trabalho em grupo. O repositório do grupo é [mtshto/TechChallenge-Fase4](https://github.com/mtshto/TechChallenge-Fase4).
+Trabalho em grupo de Isabella Rodrigues Sandes, Matheus de Oliveira, Tiago Rodrigues de Oliveira e Wesley Alexsander Lopes da Silva. O repositório do grupo é [mtshto/TechChallenge-Fase4](https://github.com/mtshto/TechChallenge-Fase4).
